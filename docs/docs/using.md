@@ -59,7 +59,7 @@ dependencies {
 maven_jar(
     name = "jspecify",
     artifact = "org.jspecify:jspecify:1.0.1",
-    sha256 = "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+    sha256 = "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
 )
 ```
 
